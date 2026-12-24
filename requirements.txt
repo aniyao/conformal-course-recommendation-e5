@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+xgboost
+scipy
+matpotlib
+seaborn
+torch
+transformers
+sentence-transformers
+joblib
